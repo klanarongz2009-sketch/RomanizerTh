@@ -6,7 +6,7 @@ RomanizerTh is a small, dependency-free Python library and command-line tool for
 
 > Please read [PROJECT_NOTICE.md](PROJECT_NOTICE.md): this is a personal project with one maintainer, irregular availability and slow replies.
 
-> **AI assistant:** Developed with Wabi as main assistant since Dec 2026.
+> **AI development:** Made with ChatGPT; the project originated with Sesame.
 
 ## Install
 
